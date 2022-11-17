@@ -15,32 +15,32 @@ Please read the [welcome section][WhatBPM] too. In a nutshell, it increases your
 It turns out more than 3000 tracks daily. 
 We may also consider analyzing the SoundCloud, Spotify and Apple Music charts in the future.
 
-> _Is it suitable for non-electronic music?_
+> _Is [WhatBPM] also suitable for non-electronic music?_
 
 **WhatBPM** provides analytics only for [EDM] genres rotating on [Beatport].
 But despite this, you can use this data for inspiration, education and any other purposes.
 
-> _What do you do if the number of tracks is the same for some value?_
+> _What do you do if the number of tracks is the same for some values?_
 
-**WhatBPM** gives more weight to tracks with a higher position in the chart. 
+**WhatBPM** gives more weight to tracks with a higher position in the charts. 
 If 3 tracks from high positions have the "A" [root note], and 3 tracks from low positions have the "D#" [root note], then the "A" [root note] wins.
 
-> _This is not called a [root note], but a [tonic][root note], man_
+> _That is not called a [root note], but a [tonic][root note], man._
 
 Yep, but the term "[root note]" is more widely used in the [EDM] community.
 
-> _I see that you are only showing the 3 most commonly used values, how can I find out more?_
+> _I see that you are only showing the 3 most commonly used values. How can I find out more?_
 
 Sure, here you go - [latest.json]. This file is updated daily.
 
-Just feed it to some [JSON beautifier].
+Just feed it to a [JSON beautifier].
 
 > _Why do you count keys and root notes separately?_
 
 I decided to separate these concepts here, because sometimes you just need to know which [root note] to start producing from.
-And sometimes you need to know exactly the most used [key / scale][key].
+And sometimes, you need to know exactly what is the most used [key / scale][key].
 
-> _What is 8A / 1m? This is the first time I have seen it_
+> _What is 8A / 1m? This is the first time I have seen it._
 
 These are the key values used in **Harmonic Mixing**. This is one of the fundamental mixing techniques of successful DJs.
 
@@ -51,21 +51,21 @@ These wheels are based on the classic [Circle of Fifths](https://en.wikipedia.or
 
 In a nutshell, the idea is that close [keys][key] mix well with each other.
 For example, "8A" mixes well with "7A", "9A", and "8B".
-Which means that "A min" tracks mix well with "D min", "E min", and "C maj".
+This means that "A min" tracks mix well with "D min", "E min", and "C maj".
 
-> _You wrote that it's forever. This is true? What if you run out of funds?_
+> _You wrote that WhatBPM will be around forever. Is this true? What if you run out of funds?_
 
 Hosting and data updates are backed by GitHub completely free of charge for us.
 This means that if me or my town is gone, **WhatBPM** will continue to work.
 Read this "Forever" as "as long as GitHub and Microsoft exist".
 
-> _I still don't believe this will increase the success of my [EDM] production, I feel like you're selling me a dummy_
+> _I still don't believe this will increase the success of my [EDM] production, I feel like you're selling me a dummy._
 
 It will increase it. It is a fact, bro.
 
-[I've been working with EDM since 2006][Explicit], and I've seen so many good tracks rejected by [DJs][mix] and [labels][label]. Especially in [VA compilations]!
+[I've been working in EDM since 2006][Explicit], and I've seen so many good tracks rejected by [DJs][mix] and [labels][label]. Especially in [VA compilations]!
 
-It's a pain for a DJ when your track doesn't fit in:
+It's a pain for a DJ when your track doesn't fit in terms of:
 1. [Key][key] & [Tempo][BPM]
 2. [Structure][arrangement]
 3. [Energy][Mastering]
@@ -76,7 +76,7 @@ The **2nd case** can be solved by the correct [arrangement] in your DAW.
 
 And the **3rd case** can be solved by my other tool - [Matchering].
 
-> _You are fundamentally doing the wrong thing. First [Matchering], now this. Your activity kills the uniqueness of artists' styles_
+> _You are fundamentally doing the wrong thing. First [Matchering], now this. Your activity kills the uniqueness of artists' styles._
 
 You can basically continue to live in your dreams, in which absolutely everyone needs your production like air.
 But the reality is that you need to take care of the quality, format and usability of your [EDM] production.
@@ -86,16 +86,16 @@ But the reality is that you need to take care of the quality, format and usabili
 Your own uniqueness and style can be successfully applied in melody composition, arrangement, sound design, and much more.
 And by adopting the generally accepted norms of your [EDM] genre, your music will become only more amazing. ✨
 
-Not to mention how much time you can save, and instead of a boring routine, devote your time to real art. 🎶
+Not to mention how much time you can save, and devote your time to real art instead of going through the motions of a boring routine. ✅
 
-> _I've always produced drum & bass at 87 [BPM], what the hell is 174? LOL_
+> _I've always produced drum & bass at 87 [BPM]. What the hell is 174? LOL_
 
 87 [BPM] and 174 [BPM] are the same from a **musical point of view**.
 Try multiplying 87 by 2.
 The source data contains tracks of both [BPM] values, although **musically** their tempos are identical.
 Therefore, we bring all [BPM] values to this range: from 91 to 182.
 
-> _Your website looks like 💩 on my device_
+> _Your website looks like 💩 on my device._
 
 You probably need to stop using Windows 7 or Internet Explorer. 🤷
 
