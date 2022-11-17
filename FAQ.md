@@ -56,7 +56,7 @@ Which means that "A min" tracks mix well with "D min", "E min", and "C maj".
 > _You wrote that it's forever. This is true? What if you run out of funds?_
 
 Hosting and data updates are backed by GitHub completely free of charge for us.
-This means that when I or my town is gone, **WhatBPM** will continue to work.
+This means that if me or my town is gone, **WhatBPM** will continue to work.
 Read this "Forever" as "as long as GitHub and Microsoft exist".
 
 > _I still don't believe this will increase the success of my [EDM] production, I feel like you're selling me a dummy_
