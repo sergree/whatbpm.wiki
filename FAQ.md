@@ -109,9 +109,9 @@ You can help the project by [buying me a coffee][BMC]. ☕
 
 Thank you!
 
-> _Why did you choose Rust? Are you a hipster?_
+> _Why did you choose [Rust]? Are you a hipster?_
 
-Rust is [moe], bruh.
+[Rust] is [moe], bruh.
 It **will** surpass C/C+, as well as all sorts of GC languages. Yes, I'm a fanatic. 🤓
 
 [WhatBPM]: https://sergree.github.io/whatbpm/
@@ -131,4 +131,5 @@ It **will** surpass C/C+, as well as all sorts of GC languages. Yes, I'm a fanat
 [arrangement]: https://en.wikipedia.org/wiki/Arrangement
 [Mastering]: https://en.wikipedia.org/wiki/Mastering_(audio)
 [BMC]: https://boosty.to/sergree
+[Rust]: https://www.rust-lang.org/
 [moe]: https://en.wikipedia.org/wiki/Moe_(slang)
