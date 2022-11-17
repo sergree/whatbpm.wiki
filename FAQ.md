@@ -13,7 +13,7 @@ Please read the [welcome section][WhatBPM] too. In a nutshell, it increases your
 
 **WhatBPM** currently analyzes the Top 100 charts for each genre from [Beatport].
 It turns out more than 3000 tracks daily. 
-We may also consider analyzing the SoundCloud, Spotify and Apple Music charts in the future.
+We may also consider analyzing the SoundCloud, Spotify, and Apple Music charts in the future.
 
 > _Is [WhatBPM] also suitable for non-electronic music?_
 
