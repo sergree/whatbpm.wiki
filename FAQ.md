@@ -18,7 +18,7 @@ We may also consider analyzing the SoundCloud, Spotify, and Apple Music charts i
 > _Is [WhatBPM] also suitable for non-electronic music?_
 
 **WhatBPM** provides analytics only for [EDM] genres rotating on [Beatport].
-But despite this, you can use this data for inspiration, education and any other purposes.
+But despite this, you can use this data for inspiration, education, and any other purposes.
 
 > _What do you do if the number of tracks is the same for some values?_
 
@@ -79,7 +79,7 @@ And the **3rd case** can be solved by my other tool - [Matchering].
 > _You are fundamentally doing the wrong thing. First [Matchering], now this. Your activity kills the uniqueness of artists' styles._
 
 You can basically continue to live in your dreams, in which absolutely everyone needs your production like air.
-But the reality is that you need to take care of the quality, format and usability of your [EDM] production.
+But the reality is that you need to take care of the quality, format, and usability of your [EDM] production.
 
 [WhatBPM] and [Matchering] are created for promising [EDM] producers who **do care**.
 
