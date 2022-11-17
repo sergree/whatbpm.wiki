@@ -23,7 +23,7 @@ But despite this, you can use this data for inspiration, education and any other
 > _What do you do if the number of tracks is the same for some values?_
 
 **WhatBPM** gives more weight to tracks with a higher position in the charts. 
-If 3 tracks from high positions have the "A" [root note], and 3 tracks from low positions have the "D#" [root note], then the "A" [root note] wins.
+If 3 tracks from high positions have the `A` [root note], and 3 tracks from low positions have the `D#` [root note], then the `A` [root note] wins.
 
 > _That is not called a [root note], but a [tonic][root note], man._
 
@@ -44,20 +44,20 @@ And sometimes, you need to know exactly what is the most used [key / scale][key]
 
 These are the key values used in **Harmonic Mixing**. This is one of the fundamental mixing techniques of successful DJs.
 
-- "8A" is "A min" in the [Camelot Wheel](https://mixedinkey.com/harmonic-mixing-guide/) notation
-- "1m" is "A min" in [Traktor's Open Key](https://blog.native-instruments.com/harmonic-mixing-rules-and-how-to-break-them/) notation
+- `8A` is `A min` in the [Camelot Wheel](https://mixedinkey.com/harmonic-mixing-guide/) notation
+- `1m` is `A min` in [Traktor's Open Key](https://blog.native-instruments.com/harmonic-mixing-rules-and-how-to-break-them/) notation
 
 These wheels are based on the classic [Circle of Fifths](https://en.wikipedia.org/wiki/Circle_of_fifths).
 
 In a nutshell, the idea is that close [keys][key] mix well with each other.
-For example, "8A" mixes well with "7A", "9A", and "8B".
-This means that "A min" tracks mix well with "D min", "E min", and "C maj".
+For example, `8A` mixes well with `7A`, `9A`, and `8B`.
+This means that `A min` tracks mix well with `D min`, `E min`, and `C maj`.
 
 > _You wrote that WhatBPM will be around forever. Is this true? What if you run out of funds?_
 
 Hosting and data updates are backed by GitHub completely free of charge for us.
 This means that if me or my town is gone, **WhatBPM** will continue to work.
-Read this "Forever" as "as long as GitHub and Microsoft exist".
+Read this `Forever` as `as long as GitHub and Microsoft exist`.
 
 > _I still don't believe this will increase the success of my [EDM] production, I feel like you're selling me a dummy._
 
@@ -81,12 +81,12 @@ And the **3rd case** can be solved by my other tool - [Matchering].
 You can basically continue to live in your dreams, in which absolutely everyone needs your production like air.
 But the reality is that you need to take care of the quality, format and usability of your [EDM] production.
 
-[WhatBPM] and [Matchering] are created for promising EDM producers who **do care**.
+[WhatBPM] and [Matchering] are created for promising [EDM] producers who **do care**.
 
 Your own uniqueness and style can be successfully applied in melody composition, arrangement, sound design, and much more.
 And by adopting the generally accepted norms of your [EDM] genre, your music will become only more amazing. ✨
 
-Not to mention how much time you can save, and devote your time to real art instead of going through the motions of a boring routine. ✅
+Not to mention how much time you can save, and devote your time to real art instead of going through the motions of a boring routine.
 
 > _I've always produced drum & bass at 87 [BPM]. What the hell is 174? LOL_
 
