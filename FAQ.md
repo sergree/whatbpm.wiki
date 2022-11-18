@@ -63,7 +63,7 @@ Read this `Forever` as `as long as GitHub and Microsoft exist`.
 
 It will increase it. It is a fact, bro.
 
-[I've been working in EDM since 2006][Explicit], and I've seen so many good tracks rejected by [DJs][mix] and [labels][label]. Especially in [VA compilations]!
+[I've been working in EDM production since 2006][Explicit], and I've seen so many good tracks rejected by [DJs][mix] and [labels][label]. Especially in [VA compilations]!
 
 It's a pain for a DJ when your track doesn't fit in terms of:
 1. [Key][key] & [Tempo][BPM]
