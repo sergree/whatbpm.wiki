@@ -1,4 +1,4 @@
-You may use [WhatBPM] data for your own purposes. 
+You can use [WhatBPM] data for your own purposes. 
 These are ordinary [JSON] files available for processing in any tech stack.
 For example, you can apply alternative analytics methods, make your own interpretation or visualization.
 The latest up-to-date data is always available here:
