@@ -5,6 +5,12 @@ what [BPM] / [root note] / [key] / [track length] to use for a new production, w
 
 Please read the [welcome section][WhatBPM].
 
+> _Do you have a video that quickly describes the project?_
+
+Sure, here you go:
+
+[![WhatBPM Promo Video](https://raw.githubusercontent.com/sergree/whatbpm/main/images/yt_thumbnail.png)][Video]
+
 > _Why does my [EDM] production need this?_
 
 Please read the [welcome section][WhatBPM] too. In a nutshell, it increases your chances of being released on a [label] or included in the [mix].
@@ -122,6 +128,7 @@ It **will** surpass C/C+, as well as all sorts of GC languages. Yes, I'm a fanat
 [label]: https://en.wikipedia.org/wiki/Record_label
 [mix]: https://en.wikipedia.org/wiki/DJ_mix
 [EDM]: https://en.wikipedia.org/wiki/Electronic_dance_music
+[Video]: https://www.youtube.com/watch?v=dc8o9dlAjnA "WhatBPM - Best BPM / Key / Root Note for Your EDM Production"
 [Beatport]: https://www.beatport.com/
 [latest.json]: https://sergree.github.io/whatbpm/latest.json
 [JSON beautifier]: https://jsonformatter.curiousconcept.com/
