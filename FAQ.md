@@ -109,6 +109,10 @@ You probably need to stop using Windows 7 or Internet Explorer. 🤷
 
 Please go to the [For Developers](https://github.com/sergree/whatbpm/wiki/For-Developers) section.
 
+> _How was WhatBPM made?_
+
+Please read [this habr article](https://habr.com/ru/post/714538/).
+
 > _How can I help your project?_
 
 You can help the project by [buying me a coffee][BMC]. ☕
