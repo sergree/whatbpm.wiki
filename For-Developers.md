@@ -115,6 +115,7 @@ definitions:
                         example: 4
             genre: 
               type: array
+              format: nullable
               items: 
                 type: object
                 properties: 
@@ -130,6 +131,42 @@ definitions:
                       count: 
                         type: number
                         example: 24
+            sub_genre: 
+              type: array
+              format: nullable
+              items: 
+                type: object
+                properties: 
+                  value: 
+                    type: string
+                    example: Full-On
+                  weighted_count: 
+                    type: object
+                    properties: 
+                      score: 
+                        type: number
+                        example: 4.002202
+                      count: 
+                        type: number
+                        example: 4
+            release_size: 
+              type: array
+              format: nullable
+              items: 
+                type: object
+                properties: 
+                  value: 
+                    type: number
+                    example: 1
+                  weighted_count: 
+                    type: object
+                    properties: 
+                      score: 
+                        type: number
+                        example: 65.99976
+                      count: 
+                        type: number
+                        example: 66
             average_duration: 
               type: number
               example: 332
@@ -199,6 +236,7 @@ definitions:
                       example: EMI
             genre: 
               type: array
+              format: nullable
               items: 
                 type: object
                 properties: 
@@ -210,6 +248,34 @@ definitions:
                     items: 
                       type: string
                       example: Tech House
+            sub_genre: 
+              type: array
+              format: nullable
+              items: 
+                type: object
+                properties: 
+                  count: 
+                    type: number
+                    example: 4
+                  values: 
+                    type: array
+                    items: 
+                      type: string
+                      example: Full-On
+            release_size: 
+              type: array
+              format: nullable
+              items: 
+                type: object
+                properties: 
+                  count: 
+                    type: number
+                    example: 66
+                  values: 
+                    type: array
+                    items: 
+                      type: number
+                      example: 1
             average_duration: 
               type: number
               example: 332
@@ -225,16 +291,23 @@ definitions:
 ```
 </details>
 
+`sub_genre` and `release_size` are filled only for a separate genre: `sub_genre` holds the sub-genres of the tracks in its chart, `release_size` the number of tracks in a release.
+A release is counted once, even if it has several tracks in the chart.
+Both are `null` for the general chart (the one without a `common_genre`) and when there is no such data, for example when no track in the chart has a sub-genre.
+The `genre` field works the other way around: it is filled only for the general chart.
+
 In a nutshell, two types of reports are generated for each genre: **standard** and **folded**.
-[WhatBPM website][WhatBPM] displays 3 top values for each type from the **standard** report ordered by **score**.
+[WhatBPM website][WhatBPM] displays the top values for each type from the **standard** report ordered by **score**.
 For example:
 
 ```
 1. 128 BPM - count 12 - score 12.003
 2. 126 BPM - count 12 - score 11.998
 3. 125 BPM - count 10 - score 10.001
---- Below is not displayed ---
 4. 130 BPM - count 10 - score 9.999
+5. 127 BPM - count 8 - score 8.001
+6. 124 BPM - count 8 - score 7.998
+--- Below is not displayed ---
 ...
 ```
 
