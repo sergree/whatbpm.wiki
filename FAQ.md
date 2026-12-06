@@ -1,7 +1,7 @@
 > _What is [WhatBPM]?_
 
 This is a daily updated information resource for [EDM] producers, answering questions such as
-what [BPM] / [root note] / [key] / [track length] to use for a new production, what [labels][label] to look at, what [EDM] genres are the most trending, and so on.
+what [BPM] / [root note] / [key] / [track length] to use for a new production, what [labels][label] to look at, how many tracks to put in a release, and what [EDM] genres and sub-genres are the most trending, and so on.
 
 Please read the [welcome section][WhatBPM].
 
@@ -35,7 +35,7 @@ If 3 tracks from high positions have the `A` [root note], and 3 tracks from low 
 
 Yep, but the term "[root note]" is more widely used in the [EDM] community.
 
-> _I see that you are only showing the 3 most commonly used values. How can I find out more?_
+> _I see that you are only showing the top values. How can I find out more?_
 
 Sure, here you go - [latest.json]. This file is updated daily.
 
@@ -141,6 +141,6 @@ It **will** surpass C/C+, as well as all sorts of GC languages. Yes, I'm a fanat
 [Matchering]: https://github.com/sergree/matchering
 [arrangement]: https://en.wikipedia.org/wiki/Arrangement
 [Mastering]: https://en.wikipedia.org/wiki/Mastering_(audio)
-[BMC]: https://boosty.to/sergree
+[BMC]: https://t.me/tribute/app?startapp=de85
 [Rust]: https://www.rust-lang.org/
 [moe]: https://en.wikipedia.org/wiki/Moe_(slang)
