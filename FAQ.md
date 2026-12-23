@@ -141,6 +141,6 @@ It **will** surpass C/C+, as well as all sorts of GC languages. Yes, I'm a fanat
 [Matchering]: https://github.com/sergree/matchering
 [arrangement]: https://en.wikipedia.org/wiki/Arrangement
 [Mastering]: https://en.wikipedia.org/wiki/Mastering_(audio)
-[BMC]: https://t.me/tribute/app?startapp=de85
+[BMC]: https://web.tribute.tg/d/e85
 [Rust]: https://www.rust-lang.org/
 [moe]: https://en.wikipedia.org/wiki/Moe_(slang)
